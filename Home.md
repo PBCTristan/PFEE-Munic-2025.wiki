@@ -5,8 +5,8 @@ This project was developed as a collaboration between [@EPITA](https://github.co
 
 
 The project was divided into multiple parts, all integrated into a Pipeline:
-- Setup: [link]()
-- Pipeline: [link]()
-- Data Generation (DonkeyCar): [link]()
-- Signal Processing: [link]()
-- Machine Learning: [link]()
+- Setup: [link](https://github.com/PBCTristan/PFEE-Munic-2025/wiki/Setup)
+- Pipeline: [link](https://github.com/PBCTristan/PFEE-Munic-2025/wiki/Pipeline)
+- Data Generation (DonkeyCar): [link](https://github.com/PBCTristan/PFEE-Munic-2025/wiki/Data-Generation)
+- Signal Processing: [link](https://github.com/PBCTristan/PFEE-Munic-2025/wiki/Signal-Processing)
+- Machine Learning: [link](https://github.com/PBCTristan/PFEE-Munic-2025/wiki/Machine-Learning)
