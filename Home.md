@@ -15,28 +15,18 @@ This project is now finalized. PFEE-Munic-2025 was designed to process and analy
 
 The PFEE-Munic-2025 project consists of several complementary modules that work together to transform raw data into actionable information. Here’s an overview of the main components:
 
-### 1. Signal Processing
+### 1. Simulator
+TODO
 
-Located in the **signal_processing** folder, this module is at the heart of the system and includes:
-- **Data Generation**: Simulates data collection (e.g., emulating sensor measurements) to feed the system.
-- **Calibration**: Adjusts the raw data using predefined coefficients and transformations to correct deviations and improve accuracy.
-- **Denoising**: Applies filters (such as low-pass or high-pass) to eliminate noise and extract the useful signal.
+### 2. Signal Processing
+TODO
 
-### 2. Classifier
-
-The **classifier** module contains the classification algorithms. After the signal processing stage, it analyzes the data to determine specific categories or states.
-
-### 3. Simulator
-
-The **simulator** folder holds the code that simulates the entire processing chain. This module allows you to test the integration of all steps—data generation, processing, and classification—in a controlled environment.
+### 3. Classifier
+TODO
 
 ### 4. CLI (Command-Line Interface)
+TODO
 
-The **cli** folder and the **pfee_cli.py** script form the command-line interface of the project. They enable you to run the different processing steps (signal processing, classification, simulation) and offer a convenient way to test or automate the pipeline.
-
-### 5. Configuration and Test Files
-
-- **testo.json**: A configuration or test file used to set parameters or validate specific functionalities within the project.
 
 ---
 
