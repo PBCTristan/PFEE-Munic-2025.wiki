@@ -1,1 +1,0 @@
-In this page, we discuss the necessary steps to get started using DonkeyCar and our Data Generation Pipeline.
