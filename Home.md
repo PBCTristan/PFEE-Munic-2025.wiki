@@ -1,54 +1,49 @@
-# Accueil
+Welcome to the PFEE-Munic-2025 Wiki!
 
-Bienvenue sur le Wiki du projet **PFEE-Munic-2025** !
+This project is now finalized. PFEE-Munic-2025 was designed to process and analyze signals through a complete data processing pipeline. This Wiki not only covers how to install, use, and configure the system, but also explains the architecture of the code and the role of each module.
 
-Ce projet, désormais finalisé, a été conçu pour traiter et analyser des signaux via une chaîne de traitement complète. Ce Wiki documente non seulement l'installation, l'utilisation et la configuration du système, mais détaille également l'architecture du code et le rôle de chacun de ses modules.
-
-## Table des matières
+## Table of Contents
 
 - [Installation](Installation)
-- [Utilisation](Utilisation)
+- [Usage](Usage)
 - [Configuration](Configuration)
-- [Architecture du Code](Architecture-du-Code)
+- [Code Architecture](Code-Architecture)
 
 ---
 
-## Aperçu du Projet
+## Project Overview
 
-Le projet **PFEE-Munic-2025** se compose de plusieurs modules complémentaires qui collaborent pour transformer des données brutes en informations exploitables. Voici un aperçu des principales parties :
+The PFEE-Munic-2025 project consists of several complementary modules that work together to transform raw data into actionable information. Here’s an overview of the main components:
 
 ### 1. Signal Processing
 
-Ce module, situé dans le dossier **signal_processing**, est au cœur du traitement des signaux et inclut :
-- **Génération de Données** : Simulation de la collecte de données (par exemple, émulation de mesures issues de capteurs) pour alimenter le système.
-- **Calibration** : Ajustement des données brutes à l’aide de coefficients et de transformations pour corriger les écarts et améliorer la précision.
-- **Débruitage** : Application de filtres (passe-bas, passe-haut, etc.) pour éliminer le bruit et isoler le signal utile.
+Located in the **signal_processing** folder, this module is at the heart of the system and includes:
+- **Data Generation**: Simulates data collection (e.g., emulating sensor measurements) to feed the system.
+- **Calibration**: Adjusts the raw data using predefined coefficients and transformations to correct deviations and improve accuracy.
+- **Denoising**: Applies filters (such as low-pass or high-pass) to eliminate noise and extract the useful signal.
 
 ### 2. Classifier
 
-Le module **classifier** regroupe les algorithmes de classification. Après traitement par le module de signal processing, il analyse les données pour déterminer des catégories ou états spécifiques.
+The **classifier** module contains the classification algorithms. After the signal processing stage, it analyzes the data to determine specific categories or states.
 
 ### 3. Simulator
 
-Le dossier **simulator** contient le code permettant de simuler la chaîne complète du système. Ce module permet de tester l'intégration des différentes étapes (génération, traitement, classification) dans un environnement contrôlé.
+The **simulator** folder holds the code that simulates the entire processing chain. This module allows you to test the integration of all steps—data generation, processing, and classification—in a controlled environment.
 
 ### 4. CLI (Command-Line Interface)
 
-Le dossier **cli** ainsi que le script **pfee_cli.py** constituent l'interface en ligne de commande du projet. Ils permettent d'exécuter les différentes étapes du traitement en lançant les modules correspondants (signal processing, classification, simulation) et offrent une interface pratique pour tester ou automatiser le pipeline.
+The **cli** folder and the **pfee_cli.py** script form the command-line interface of the project. They enable you to run the different processing steps (signal processing, classification, simulation) and offer a convenient way to test or automate the pipeline.
 
-### 5. Fichiers de Configuration et Tests
+### 5. Configuration and Test Files
 
-- **testo.json** : Fichier de configuration ou de test utilisé pour paramétrer ou valider certaines fonctionnalités du projet.
+- **testo.json**: A configuration or test file used to set parameters or validate specific functionalities within the project.
 
 ---
 
-Ce Wiki vous guidera à travers :
+This Wiki will guide you through:
+- **Installation**: How to set up your environment.
+- **Usage**: How to launch and operate the main features.
+- **Configuration**: How to adjust settings to fit your needs.
+- **Code Architecture**: Detailed explanations of each module and their interactions.
 
-- **L'installation** pour préparer votre environnement.
-- **L'utilisation** pour lancer et exploiter les fonctionnalités principales.
-- **La configuration** pour adapter les paramètres selon vos besoins.
-- **L'architecture du Code** qui détaille le rôle et l'interaction des différents modules.
-
-Explorez les sections pour en savoir plus sur chaque aspect du projet et comprendre comment les différents modules s'articulent pour former un système cohérent et performant.
-
-Bonne navigation !
+Enjoy exploring the Wiki and learning more about PFEE-Munic-2025!
