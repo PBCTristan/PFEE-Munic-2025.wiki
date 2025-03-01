@@ -24,7 +24,7 @@ TODO
 
 The rotation step ensures that the 3D data is aligned correctly by applying rotations along the x, y, and z axes. This step takes place before calibration . The function rotate_data applies all three previous rotations functions for each axys. Then, to find the best orientation, the calibrate function optimizes the angles and minimize the sum of the different angles after rotation.
 
-The implementation is handled in rotation.py, where three rotation matrices are used with numpy to transform the data.
+The implementation is handled in calibration.py, where three rotation matrices are used with numpy.
 
 #### 2.1 Denoising
 
